@@ -8,7 +8,11 @@ module.exports = {
     filename: "bootstrap.js",
   },
   mode: "development",
+  // webpack 5: wasm-pack's output is imported as async WebAssembly.
+  experiments: {
+    asyncWebAssembly: true,
+  },
   plugins: [
-    new CopyWebpackPlugin(['index.html'])
+    new CopyWebpackPlugin({ patterns: ["index.html"] }),
   ],
 };

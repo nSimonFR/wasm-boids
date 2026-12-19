@@ -15,14 +15,14 @@
   "author": "nSimonFR",
   "license": "MIT",
   "dependencies": {
-    "wasm-boids": "file:../pkg",
-    "pixi.js": "^5.2.1"
+    "pixi.js": "^5.2.1",
+    "wasm-boids": "file:../pkg"
   },
   "devDependencies": {
+    "copy-webpack-plugin": "^13.0.0",
     "hello-wasm-pack": "^0.1.0",
-    "webpack": "^4.29.3",
-    "webpack-cli": "^3.1.0",
-    "webpack-dev-server": "^3.1.5",
-    "copy-webpack-plugin": "^5.0.0"
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^6.4.1"
   }
 }
